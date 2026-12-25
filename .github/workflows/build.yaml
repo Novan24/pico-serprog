@@ -14,7 +14,7 @@ jobs:
 
       - uses: actions/checkout@v4
 
-      - run: git clone -b 2.1.1 https://github.com/raspberrypi/pico-sdk
+      - run: git clone -b 2.3.1 https://github.com/raspberrypi/pico-sdk
       - run: cd pico-sdk && git submodule update --init lib/tinyusb
 
       - run: cmake -DPICO_SDK_PATH=$PWD/pico-sdk -DPICO_STDIO_USB=ON .
